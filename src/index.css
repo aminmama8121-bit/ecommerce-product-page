@@ -1,0 +1,792 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   NIKE AIR MAX PRO 2025 - PREMIUM LUXURY STYLES
+   Inspired by Apple, Nike, Stripe - Clean & Elegant
+   ============================================ */
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  background: #fafbfc;
+}
+
+/* Elegant Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* ============================================
+   PREMIUM BACKGROUND - SUBTLE & CLEAN
+   ============================================ */
+.premium-bg {
+  background: linear-gradient(180deg, #fafbfc 0%, #f8fafc 50%, #f1f5f9 100%);
+  min-height: 100vh;
+}
+
+.dark .premium-bg {
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+}
+
+/* ============================================
+   GLASS CARD - ELEGANT WHITE
+   ============================================ */
+.glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.04),
+    0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.dark .glass-card {
+  background: rgba(30, 41, 59, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.2),
+    0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================================
+   PRODUCT CARD - PREMIUM WHITE
+   ============================================ */
+.product-card {
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow:
+    0 4px 6px rgba(0, 0, 0, 0.02),
+    0 12px 24px rgba(0, 0, 0, 0.04),
+    0 24px 48px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.product-card:hover {
+  box-shadow:
+    0 8px 16px rgba(0, 0, 0, 0.04),
+    0 24px 48px rgba(0, 0, 0, 0.06),
+    0 48px 80px rgba(0, 0, 0, 0.04);
+  transform: translateY(-2px);
+}
+
+/* ============================================
+   IMAGE CONTAINER - SOFT GRAY GRADIENT
+   ============================================ */
+.image-container {
+  background: linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.image-container::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at 30% 20%,
+    rgba(124, 58, 237, 0.03) 0%,
+    transparent 50%
+  );
+  pointer-events: none;
+}
+
+/* ============================================
+   GRADIENT TEXT - REFINED
+   ============================================ */
+.gradient-text {
+  background: linear-gradient(135deg, #1e293b 0%, #475569 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-purple {
+  background: linear-gradient(135deg, #7c3aed 0%, #a855f7 50%, #ec4899 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .gradient-text {
+  background: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ============================================
+   PREMIUM BUTTON - ELEGANT GRADIENT
+   ============================================ */
+.btn-premium {
+  position: relative;
+  background: linear-gradient(135deg, #7c3aed 0%, #9333ea 50%, #a855f7 100%);
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 18px 36px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow:
+    0 4px 14px rgba(124, 58, 237, 0.35),
+    0 2px 4px rgba(0, 0, 0, 0.1);
+  letter-spacing: -0.01em;
+}
+
+.btn-premium:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow:
+    0 8px 25px rgba(124, 58, 237, 0.45),
+    0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-premium:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.btn-premium::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: left 0.6s ease;
+}
+
+.btn-premium:hover::before {
+  left: 100%;
+}
+
+/* Success State */
+.btn-premium.success {
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
+}
+
+/* ============================================
+   COLOR SWATCHES - ELEGANT WITH RING
+   ============================================ */
+.color-swatch {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 3px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.color-swatch:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  border-color: #cbd5e1;
+}
+
+.color-swatch.selected {
+  border-color: transparent;
+  box-shadow:
+    0 0 0 3px #7c3aed,
+    0 0 0 6px rgba(124, 58, 237, 0.2),
+    0 8px 20px rgba(124, 58, 237, 0.25);
+  transform: scale(1.05);
+}
+
+/* ============================================
+   SIZE BUTTONS - CLEAN MINIMAL
+   ============================================ */
+.size-btn {
+  position: relative;
+  padding: 14px 22px;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  color: #334155;
+}
+
+.size-btn:hover:not(:disabled) {
+  border-color: #a78bfa;
+  background: #faf5ff;
+}
+
+.size-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.size-btn.selected {
+  background: #7c3aed;
+  border-color: #7c3aed;
+  color: white;
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+}
+
+.size-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  text-decoration: line-through;
+  background: #f8fafc;
+}
+
+.dark .size-btn {
+  background: #1e293b;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+.dark .size-btn:hover:not(:disabled) {
+  border-color: #7c3aed;
+  background: #1e1b4b;
+}
+
+.dark .size-btn.selected {
+  background: #7c3aed;
+  border-color: #7c3aed;
+}
+
+/* ============================================
+   QUANTITY SELECTOR - CLEAN BORDER
+   ============================================ */
+.quantity-selector {
+  display: inline-flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 4px;
+  border: 2px solid #e2e8f0;
+}
+
+.dark .quantity-selector {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.quantity-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 500;
+  color: #64748b;
+  transition: all 0.2s ease;
+}
+
+.quantity-btn:hover {
+  background: #f1f5f9;
+  color: #7c3aed;
+}
+
+.quantity-btn:active {
+  transform: scale(0.95);
+}
+
+.dark .quantity-btn:hover {
+  background: #334155;
+}
+
+/* ============================================
+   BADGES - REFINED & ELEGANT
+   ============================================ */
+.badge-discount {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  color: #1e293b;
+  box-shadow: 0 2px 8px rgba(251, 191, 36, 0.3);
+  letter-spacing: 0.02em;
+}
+
+.badge-shipping {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  background: rgba(6, 182, 212, 0.1);
+  backdrop-filter: blur(8px);
+  color: #0891b2;
+  border: 1px solid rgba(6, 182, 212, 0.2);
+}
+
+.badge-stock {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  background: rgba(16, 185, 129, 0.08);
+  color: #059669;
+  border: 1px solid rgba(16, 185, 129, 0.15);
+}
+
+.badge-stock::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.2); }
+}
+
+/* ============================================
+   TABS - PILL STYLE MINIMAL
+   ============================================ */
+.tabs-container {
+  display: inline-flex;
+  gap: 4px;
+  background: #f1f5f9;
+  padding: 4px;
+  border-radius: 12px;
+}
+
+.dark .tabs-container {
+  background: #1e293b;
+}
+
+.tab-btn {
+  position: relative;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  color: #64748b;
+}
+
+.tab-btn:hover {
+  color: #334155;
+}
+
+.dark .tab-btn:hover {
+  color: #e2e8f0;
+}
+
+.tab-btn.active {
+  background: #ffffff;
+  color: #1e293b;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.dark .tab-btn.active {
+  background: #334155;
+  color: #f8fafc;
+}
+
+/* ============================================
+   THUMBNAILS - CLEAN BORDERS
+   ============================================ */
+.thumbnail {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 2px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.thumbnail:hover {
+  transform: scale(1.05);
+  border-color: #cbd5e1;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.thumbnail.selected {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.2);
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ============================================
+   WISHLIST BUTTON - MINIMAL OUTLINE
+   ============================================ */
+.wishlist-btn {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  border: 2px solid #e2e8f0;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wishlist-btn:hover {
+  border-color: #f472b6;
+  background: #fdf2f8;
+  transform: scale(1.05);
+}
+
+.wishlist-btn.active {
+  background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
+  border-color: transparent;
+  box-shadow: 0 4px 14px rgba(236, 72, 153, 0.35);
+}
+
+.wishlist-btn.active svg {
+  color: white;
+  fill: white;
+}
+
+.dark .wishlist-btn {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.dark .wishlist-btn:hover {
+  border-color: #f472b6;
+  background: #1e1b4b;
+}
+
+/* ============================================
+   REVIEW CARDS - CLEAN WHITE
+   ============================================ */
+.review-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid #f1f5f9;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.review-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  border-color: #e2e8f0;
+}
+
+.dark .review-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.avatar-ring {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  padding: 2px;
+  background: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%);
+}
+
+.avatar-ring img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+/* ============================================
+   DARK MODE TOGGLE - REFINED
+   ============================================ */
+.dark-toggle {
+  position: relative;
+  width: 56px;
+  height: 28px;
+  border-radius: 50px;
+  background: #f1f5f9;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #e2e8f0;
+}
+
+.dark .dark-toggle {
+  background: #334155;
+  border-color: #475569;
+}
+
+.dark-toggle-knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dark .dark-toggle-knob {
+  transform: translateX(28px);
+  background: #7c3aed;
+}
+
+/* ============================================
+   SCROLL REVEAL ANIMATIONS
+   ============================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ============================================
+   FEATURE CARD - SUBTLE HOVER
+   ============================================ */
+.feature-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 28px;
+  border: 1px solid #f1f5f9;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
+  border-color: #e2e8f0;
+}
+
+.dark .feature-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+/* ============================================
+   NEWSLETTER CTA - PREMIUM GRADIENT
+   ============================================ */
+.newsletter-cta {
+  background: linear-gradient(135deg, #7c3aed 0%, #9333ea 50%, #c026d3 100%);
+  border-radius: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.newsletter-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 30%, rgba(255, 255, 255, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 70%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* ============================================
+   TRUST BADGES - SUBTLE BACKGROUND
+   ============================================ */
+.trust-badge {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #f1f5f9;
+  transition: all 0.3s ease;
+}
+
+.trust-badge:hover {
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.dark .trust-badge {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+/* ============================================
+   PRICE STYLING - BOLD & CLEAN
+   ============================================ */
+.price-current {
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .price-current {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ============================================
+   CONFETTI ANIMATION
+   ============================================ */
+@keyframes confetti {
+  0% {
+    opacity: 1;
+    transform: scale(0) translateY(0) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1) translateY(-80px) rotate(360deg);
+  }
+}
+
+/* ============================================
+   STAR RATING
+   ============================================ */
+.star-filled {
+  color: #fbbf24;
+}
+
+.star-empty {
+  color: #e2e8f0;
+}
+
+/* ============================================
+   ACCESSIBILITY - REDUCE MOTION
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+  .color-swatch {
+    width: 48px;
+    height: 48px;
+  }
+
+  .thumbnail {
+    width: 64px;
+    height: 64px;
+  }
+
+  .size-btn {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
+  .btn-premium {
+    padding: 16px 28px;
+    font-size: 15px;
+  }
+
+  .price-current {
+    font-size: 36px;
+  }
+}
+
+/* ============================================
+   CART ANIMATIONS
+   ============================================ */
+@keyframes bounce-once {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  25% {
+    transform: translateY(-8px);
+  }
+  50% {
+    transform: translateY(0);
+  }
+  75% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-bounce-once {
+  animation: bounce-once 0.6s ease-out;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out;
+}
